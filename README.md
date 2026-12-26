@@ -99,7 +99,7 @@ Selected work in 3D quality assessment, XR and multimedia systems:
 
 ## Education
 
-**M.Sc. in Radiotechnics** — Moscow Technical University of Communications and Informatics (MTUCI).  
+**Master's student in Radiotechnics** — Moscow Technical University of Communications and Informatics (MTUCI).  
 **B.Sc. with honours** — Infocommunication Technologies and Communication Systems, MTUCI.
 
 ---
