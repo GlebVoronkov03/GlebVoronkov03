@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="388" viewBox="0 0 1000 388" role="img" aria-label="Detected frameworks and technologies by repository share">
 <style>text{font-family:Inter,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}.muted{fill:#9ca3af}.value{fill:#f3f4f6;font-weight:700}.label{fill:#a1a1aa;font-size:12px}.title{fill:#f9fafb;font-size:16px;font-weight:700}</style>
 <rect width="100%" height="100%" rx="14" fill="#111827" stroke="#374151"/>
-<text x="24" y="30" class="title">FRAMEWORKS & LIBRARIES · SHARE OF REPOSITORIES</text>
+<text x="24" y="30" class="title">FRAMEWORKS &amp; LIBRARIES · SHARE OF REPOSITORIES</text>
 <circle cx="33" cy="57" r="10" fill="#60a5fa"/><text x="33" y="61" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">N</text>
 <text x="55" y="64" fill="#e5e7eb" font-size="13">NumPy</text>
 <rect x="230" y="52" width="500" height="10" rx="5" fill="#374151"/>
