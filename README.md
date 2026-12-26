@@ -10,6 +10,18 @@
 
 I build AI-powered engineering tools, multi-agent systems, and research software. My work combines applied machine learning, 3D content analysis, signal processing, and experimental validation.
 
+### Selected project metrics
+
+| Project | Demonstrable engineering figures |
+|---|---|
+| [PLER 2.0](https://github.com/GlebVoronkov03/PLER) | **4 platform targets** (Windows x64, Linux x64, macOS ARM64 and x64); **2 package ecosystems** (PyPI and npm); C ABI, CLI and GUI; 2,000-ray example configuration. |
+| [3D Quality Bench](https://github.com/GlebVoronkov03/3d-quality-bench) | **20+ metric wrappers**; **4 degradation families** (noise, smoothing, decimation and hybrid); **3 MOS correlation statistics** (PLCC, SROCC and Kendall). |
+| [AI Team Orchestrator](https://github.com/GlebVoronkov03/ai-team-orchestrator) | **4-stage agent workflow**: researcher → engineer → verifier → methodology writer; optional RAG and local Ollama fallback. |
+| [FxLMS ANC Lab](https://github.com/GlebVoronkov03/fxlms-anc-lab) | Measured secondary-path peak of **≈43.7 ms at 48 kHz** in one laptop-bench impulse-response capture; offline FxLMS simulation and WASAPI measurement tooling. |
+| [Acoustic Localization](https://github.com/GlebVoronkov03/acoustic-localization) | **7 preset source positions**; 48 kHz stereo pipeline; **3 panning laws** (linear, sin–cos and constant-power). |
+
+*Figures describe documented implementation scope or a specific recorded experiment; they are not comparative performance claims or independently replicated benchmarks.*
+
 ## GitHub at a glance
 
 The cards below are generated from the public repositories and GitHub API. They refresh automatically every day.
