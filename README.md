@@ -45,7 +45,7 @@ Languages are aggregated from GitHub's repository language statistics and weight
 Frameworks and libraries are detected from dependency manifests and build configuration files. Percentages show the share of scanned public repositories in which a technology is declared.
 
 <p align="center">
-  <img src="assets/generated/technologies.svg" alt="Automatically detected frameworks and technologies by repository prevalence" width="100%" />
+  <img src="assets/generated/technologies.svg?v=20261227" alt="Automatically detected frameworks and technologies by repository prevalence" width="100%" />
 </p>
 
 <p align="center">
