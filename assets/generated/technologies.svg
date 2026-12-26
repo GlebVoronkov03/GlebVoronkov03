@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1000" height="388" viewBox="0 0 1000 388" role="img" aria-label="Detected frameworks and technologies by repository share">
 <style>text{font-family:Inter,-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif}.muted{fill:#9ca3af}.value{fill:#f3f4f6;font-weight:700}.label{fill:#a1a1aa;font-size:12px}.title{fill:#f9fafb;font-size:16px;font-weight:700}</style>
 <rect width="100%" height="100%" rx="14" fill="#111827" stroke="#374151"/>
-<text x="24" y="30" class="title">FRAMEWORKS LIBRARIES · SHARE OF REPOSITORIES</text>
+<text x="24" y="30" class="title">FRAMEWORKS & LIBRARIES · SHARE OF REPOSITORIES</text>
 <circle cx="33" cy="57" r="10" fill="#60a5fa"/><text x="33" y="61" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">N</text>
 <text x="55" y="64" fill="#e5e7eb" font-size="13">NumPy</text>
 <rect x="230" y="52" width="500" height="10" rx="5" fill="#374151"/>
@@ -14,50 +14,50 @@
 <rect x="230" y="82" width="153.85" height="10" rx="5" fill="#34d399"/>
 <text x="755" y="94" fill="#e5e7eb" font-size="12">30.8%</text>
 <text x="835" y="94" class="muted" font-size="11">4/13 repos</text>
-<circle cx="33" cy="117" r="10" fill="#fbbf24"/><text x="33" y="121" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">O</text>
-<text x="55" y="124" fill="#e5e7eb" font-size="13">Open3D</text>
+<circle cx="33" cy="117" r="10" fill="#fbbf24"/><text x="33" y="121" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">F</text>
+<text x="55" y="124" fill="#e5e7eb" font-size="13">FastAPI</text>
 <rect x="230" y="112" width="500" height="10" rx="5" fill="#374151"/>
 <rect x="230" y="112" width="115.38" height="10" rx="5" fill="#fbbf24"/>
 <text x="755" y="124" fill="#e5e7eb" font-size="12">23.1%</text>
 <text x="835" y="124" class="muted" font-size="11">3/13 repos</text>
-<circle cx="33" cy="147" r="10" fill="#f472b6"/><text x="33" y="151" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">T</text>
-<text x="55" y="154" fill="#e5e7eb" font-size="13">Trimesh</text>
+<circle cx="33" cy="147" r="10" fill="#f472b6"/><text x="33" y="151" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">O</text>
+<text x="55" y="154" fill="#e5e7eb" font-size="13">Open3D</text>
 <rect x="230" y="142" width="500" height="10" rx="5" fill="#374151"/>
 <rect x="230" y="142" width="115.38" height="10" rx="5" fill="#f472b6"/>
 <text x="755" y="154" fill="#e5e7eb" font-size="12">23.1%</text>
 <text x="835" y="154" class="muted" font-size="11">3/13 repos</text>
-<circle cx="33" cy="177" r="10" fill="#a78bfa"/><text x="33" y="181" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">F</text>
-<text x="55" y="184" fill="#e5e7eb" font-size="13">FastAPI</text>
+<circle cx="33" cy="177" r="10" fill="#a78bfa"/><text x="33" y="181" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">T</text>
+<text x="55" y="184" fill="#e5e7eb" font-size="13">Trimesh</text>
 <rect x="230" y="172" width="500" height="10" rx="5" fill="#374151"/>
-<rect x="230" y="172" width="76.92" height="10" rx="5" fill="#a78bfa"/>
-<text x="755" y="184" fill="#e5e7eb" font-size="12">15.4%</text>
-<text x="835" y="184" class="muted" font-size="11">2/13 repos</text>
-<circle cx="33" cy="207" r="10" fill="#fb923c"/><text x="33" y="211" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">S</text>
-<text x="55" y="214" fill="#e5e7eb" font-size="13">Streamlit</text>
+<rect x="230" y="172" width="115.38" height="10" rx="5" fill="#a78bfa"/>
+<text x="755" y="184" fill="#e5e7eb" font-size="12">23.1%</text>
+<text x="835" y="184" class="muted" font-size="11">3/13 repos</text>
+<circle cx="33" cy="207" r="10" fill="#fb923c"/><text x="33" y="211" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">C</text>
+<text x="55" y="214" fill="#e5e7eb" font-size="13">ChromaDB</text>
 <rect x="230" y="202" width="500" height="10" rx="5" fill="#374151"/>
 <rect x="230" y="202" width="76.92" height="10" rx="5" fill="#fb923c"/>
 <text x="755" y="214" fill="#e5e7eb" font-size="12">15.4%</text>
 <text x="835" y="214" class="muted" font-size="11">2/13 repos</text>
-<circle cx="33" cy="237" r="10" fill="#22d3ee"/><text x="33" y="241" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">C</text>
-<text x="55" y="244" fill="#e5e7eb" font-size="13">ChromaDB</text>
+<circle cx="33" cy="237" r="10" fill="#22d3ee"/><text x="33" y="241" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">S</text>
+<text x="55" y="244" fill="#e5e7eb" font-size="13">Streamlit</text>
 <rect x="230" y="232" width="500" height="10" rx="5" fill="#374151"/>
-<rect x="230" y="232" width="38.46" height="10" rx="5" fill="#22d3ee"/>
-<text x="755" y="244" fill="#e5e7eb" font-size="12">7.7%</text>
-<text x="835" y="244" class="muted" font-size="11">1/13 repos</text>
+<rect x="230" y="232" width="76.92" height="10" rx="5" fill="#22d3ee"/>
+<text x="755" y="244" fill="#e5e7eb" font-size="12">15.4%</text>
+<text x="835" y="244" class="muted" font-size="11">2/13 repos</text>
 <circle cx="33" cy="267" r="10" fill="#f87171"/><text x="33" y="271" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">L</text>
 <text x="55" y="274" fill="#e5e7eb" font-size="13">LangChain</text>
 <rect x="230" y="262" width="500" height="10" rx="5" fill="#374151"/>
 <rect x="230" y="262" width="38.46" height="10" rx="5" fill="#f87171"/>
 <text x="755" y="274" fill="#e5e7eb" font-size="12">7.7%</text>
 <text x="835" y="274" class="muted" font-size="11">1/13 repos</text>
-<circle cx="33" cy="297" r="10" fill="#a3e635"/><text x="33" y="301" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">P</text>
-<text x="55" y="304" fill="#e5e7eb" font-size="13">PyQt</text>
+<circle cx="33" cy="297" r="10" fill="#a3e635"/><text x="33" y="301" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">L</text>
+<text x="55" y="304" fill="#e5e7eb" font-size="13">LangGraph</text>
 <rect x="230" y="292" width="500" height="10" rx="5" fill="#374151"/>
 <rect x="230" y="292" width="38.46" height="10" rx="5" fill="#a3e635"/>
 <text x="755" y="304" fill="#e5e7eb" font-size="12">7.7%</text>
 <text x="835" y="304" class="muted" font-size="11">1/13 repos</text>
 <circle cx="33" cy="327" r="10" fill="#c084fc"/><text x="33" y="331" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">P</text>
-<text x="55" y="334" fill="#e5e7eb" font-size="13">PyTorch</text>
+<text x="55" y="334" fill="#e5e7eb" font-size="13">PyQt</text>
 <rect x="230" y="322" width="500" height="10" rx="5" fill="#374151"/>
 <rect x="230" y="322" width="38.46" height="10" rx="5" fill="#c084fc"/>
 <text x="755" y="334" fill="#e5e7eb" font-size="12">7.7%</text>
