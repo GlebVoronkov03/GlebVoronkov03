@@ -200,7 +200,7 @@ def draw_technologies(technology_counts, repo_count, today):
     top = sorted(technology_counts.items(), key=lambda item: (-item[1], item[0]))[:10]
     height = 88 + max(1, len(top)) * 30
     p = svg_base(1000, height, "Detected frameworks and technologies by repository share")
-    p.append('<text x="24" y="30" class="title">FRAMEWORKS & LIBRARIES · SHARE OF REPOSITORIES</text>')
+    p.append('<text x="24" y="30" class="title">FRAMEWORKS &amp; LIBRARIES · SHARE OF REPOSITORIES</text>')
     palette = ["#60a5fa", "#34d399", "#fbbf24", "#f472b6", "#a78bfa", "#fb923c", "#22d3ee", "#f87171", "#a3e635", "#c084fc"]
     for index, (technology, count) in enumerate(top):
         y = 64 + index * 30
