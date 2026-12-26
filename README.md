@@ -4,7 +4,7 @@
 
 **AI Engineer & Researcher** · Applied AI · Intelligent Systems · 3D Computer Vision · Signal Processing
 
-[Portfolio](https://glebvoronkov03.github.io/gleb-web-portfolio/) · [Publications](https://glebvoronkov03.github.io/gleb-web-portfolio/publications.html) · [ORCID](https://orcid.org/0009-0006-6550-0000) · [Email](mailto:glebvoronkov03@gmail.com)
+[Portfolio](https://glebvoronkov03.github.io/gleb-web-portfolio/) · [Publications](https://glebvoronkov03.github.io/gleb-web-portfolio/publications.html) · [ORCID](https://orcid.org/0009-0006-5711-3817) · [Email](mailto:glebvoronkov03@gmail.com)
 
 </div>
 
@@ -27,7 +27,17 @@ The cards below are generated from the public repositories and GitHub API. They 
 Languages are aggregated from GitHub's repository language statistics and weighted by code bytes. The percentages describe the language mix across owned public, non-fork repositories — not time spent or proficiency.
 
 <p align="center">
-  <img src="assets/generated/languages.svg" alt="Automatically detected programming languages and their share of code" width="100%" />
+  <img src="assets/generated/languages.svg" alt="Programming language distribution by code bytes" width="100%" />
+</p>
+
+Frameworks and libraries are detected from dependency manifests and build configuration files. Percentages show the share of scanned public repositories in which a technology is declared.
+
+<p align="center">
+  <img src="assets/generated/technologies.svg" alt="Automatically detected frameworks and technologies by repository prevalence" width="100%" />
+</p>
+
+<p align="center">
+  <img src="assets/generated/top-repos.svg" alt="Top repositories by stars" width="100%" />
 </p>
 
 ## Featured projects
