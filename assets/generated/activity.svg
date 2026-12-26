@@ -26,8 +26,8 @@
 <rect x="576" y="148.0" width="48" height="2.0" rx="5" fill="#60a5fa"/>
 <text x="600.0" y="142.0" text-anchor="middle" fill="#e5e7eb" font-size="10">0</text>
 <text x="600.0" y="170" text-anchor="middle" class="label">Aug 26</text>
-<rect x="654" y="120.0" width="48" height="30.0" rx="5" fill="#60a5fa"/>
-<text x="678.0" y="114.0" text-anchor="middle" fill="#e5e7eb" font-size="10">14</text>
+<rect x="654" y="120.7" width="48" height="29.3" rx="5" fill="#60a5fa"/>
+<text x="678.0" y="114.7" text-anchor="middle" fill="#e5e7eb" font-size="10">14</text>
 <text x="678.0" y="170" text-anchor="middle" class="label">Sep 26</text>
 <rect x="732" y="148.0" width="48" height="2.0" rx="5" fill="#60a5fa"/>
 <text x="756.0" y="142.0" text-anchor="middle" fill="#e5e7eb" font-size="10">0</text>
@@ -36,7 +36,7 @@
 <text x="834.0" y="141.9" text-anchor="middle" fill="#e5e7eb" font-size="10">1</text>
 <text x="834.0" y="170" text-anchor="middle" class="label">Nov 26</text>
 <rect x="888" y="58.0" width="48" height="92.0" rx="5" fill="#60a5fa"/>
-<text x="912.0" y="52.0" text-anchor="middle" fill="#e5e7eb" font-size="10">43</text>
+<text x="912.0" y="52.0" text-anchor="middle" fill="#e5e7eb" font-size="10">44</text>
 <text x="912.0" y="170" text-anchor="middle" class="label">Dec 26</text>
 <text x="24" y="188" class="muted" font-size="9">GitHub commit search by author and committer date; search indexing may affect counts.</text>
 </svg>
