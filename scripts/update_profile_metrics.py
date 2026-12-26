@@ -43,13 +43,13 @@ TECH_MARKERS = {
     "CMake": ["cmakelists.txt"],
     "Docker": ["dockerfile", "docker-compose"],
 }
-ICON_SLUGS = {
-    "Python": "python", "C": "c", "C++": "cplusplus", "C#": "csharp",
-    "Java": "java", "JavaScript": "javascript", "TypeScript": "typescript",
-    "Go": "go", "Rust": "rust", "Ruby": "ruby", "PHP": "php",
-    "Swift": "swift", "Kotlin": "kotlin", "Dart": "dart",
-    "HTML": "html5", "CSS": "css3", "Shell": "bash", "CMake": "cmake",
-    "Dockerfile": "docker", "Jupyter Notebook": "jupyter",
+ICON_LABELS = {
+    "Python": "PY", "C": "C", "C++": "C+", "C#": "C#",
+    "Java": "JV", "JavaScript": "JS", "TypeScript": "TS",
+    "Go": "GO", "Rust": "RS", "Ruby": "RB", "PHP": "PH",
+    "Swift": "SW", "Kotlin": "KT", "Dart": "DT",
+    "HTML": "HT", "CSS": "CS", "Shell": "SH", "CMake": "CM",
+    "Dockerfile": "DK", "Jupyter Notebook": "JN",
 }
 
 def request_json(url):
@@ -184,13 +184,8 @@ def draw_languages(languages, today, repo_count):
         y = 64 + index * 30
         percent = size * 100 / total if total else 0
         color = palette[index % len(palette)]
-        icon = ICON_SLUGS.get(language)
-        if icon:
-            url = f"https://cdn.jsdelivr.net/gh/devicons/devicon/icons/{icon}/{icon}-original.svg"
-            p.append(f'<image href="{url}" x="24" y="{y-17}" width="19" height="19"/>')
-        else:
-            initials = html.escape("".join(word[0] for word in language.split()[:2]).upper()[:2])
-            p.append(f'<circle cx="33" cy="{y-7}" r="10" fill="{color}"/><text x="33" y="{y-3}" text-anchor="middle" fill="#111827" font-size="9" font-weight="700">{initials}</text>')
+        initials = html.escape(ICON_LABELS.get(language, "".join(word[0] for word in language.split()[:2]).upper()[:2]))
+        p.append(f'<circle cx="33" cy="{y-7}" r="10" fill="{color}"/><text x="33" y="{y-3}" text-anchor="middle" fill="#111827" font-size="8" font-weight="700">{initials}</text>')
         p.append(f'<text x="55" y="{y}" fill="#e5e7eb" font-size="13">{html.escape(language)}</text>')
         p.append(f'<rect x="230" y="{y-12}" width="500" height="10" rx="5" fill="#374151"/>')
         p.append(f'<rect x="230" y="{y-12}" width="{500*percent/100:.2f}" height="10" rx="5" fill="{color}"/>')
