@@ -17,17 +17,17 @@
 <rect x="342" y="148.0" width="48" height="2.0" rx="5" fill="#60a5fa"/>
 <text x="366.0" y="142.0" text-anchor="middle" fill="#e5e7eb" font-size="10">0</text>
 <text x="366.0" y="170" text-anchor="middle" class="label">May 26</text>
-<rect x="420" y="148.0" width="48" height="2.0" rx="5" fill="#60a5fa"/>
-<text x="444.0" y="142.0" text-anchor="middle" fill="#e5e7eb" font-size="10">0</text>
+<rect x="420" y="150.0" width="48" height="0.0" rx="5" fill="#4b5563"/>
+<text x="444.0" y="144.0" text-anchor="middle" fill="#e5e7eb" font-size="10">—</text>
 <text x="444.0" y="170" text-anchor="middle" class="label">Jun 26</text>
-<rect x="498" y="148.0" width="48" height="2.0" rx="5" fill="#60a5fa"/>
-<text x="522.0" y="142.0" text-anchor="middle" fill="#e5e7eb" font-size="10">0</text>
+<rect x="498" y="150.0" width="48" height="0.0" rx="5" fill="#4b5563"/>
+<text x="522.0" y="144.0" text-anchor="middle" fill="#e5e7eb" font-size="10">—</text>
 <text x="522.0" y="170" text-anchor="middle" class="label">Jul 26</text>
-<rect x="576" y="148.0" width="48" height="2.0" rx="5" fill="#60a5fa"/>
-<text x="600.0" y="142.0" text-anchor="middle" fill="#e5e7eb" font-size="10">0</text>
+<rect x="576" y="150.0" width="48" height="0.0" rx="5" fill="#4b5563"/>
+<text x="600.0" y="144.0" text-anchor="middle" fill="#e5e7eb" font-size="10">—</text>
 <text x="600.0" y="170" text-anchor="middle" class="label">Aug 26</text>
-<rect x="654" y="58.0" width="48" height="92.0" rx="5" fill="#60a5fa"/>
-<text x="678.0" y="52.0" text-anchor="middle" fill="#e5e7eb" font-size="10">14</text>
+<rect x="654" y="150.0" width="48" height="0.0" rx="5" fill="#4b5563"/>
+<text x="678.0" y="144.0" text-anchor="middle" fill="#e5e7eb" font-size="10">—</text>
 <text x="678.0" y="170" text-anchor="middle" class="label">Sep 26</text>
 <rect x="732" y="150.0" width="48" height="0.0" rx="5" fill="#4b5563"/>
 <text x="756.0" y="144.0" text-anchor="middle" fill="#e5e7eb" font-size="10">—</text>
